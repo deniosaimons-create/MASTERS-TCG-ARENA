@@ -159,7 +159,7 @@
         "autoPlayFromHand": {
           "Monstro Efeito": "Monsters",
           "Monstro Normal": "Monsters",
-          "Magia": "Stack",
+          "Magia": "SupportZone",
           "Armadilha": "TrapSet"
         },
         "autoPlayFromStack": {
