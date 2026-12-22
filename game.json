@@ -120,29 +120,23 @@
         "sectionsDict": {
           "Monsters": {
             "isHidden": "no",
-            "height": 15,
+            "height": 18,
             "alignment": "CENTER",
             "isHorizontalAllowed": true
           },
           "SupportZone": {
             "isHidden": "no",
-            "height": 7.5,
+            "height": 9,
             "alignment": "CENTER",
             "isHorizontalAllowed": true,
             "displayedTitle": "Zona de Suporte"
           },
           "FieldZone": {
             "isHidden": "no",
-            "height": 15,
+            "height": 9,
             "alignment": "CENTER",
             "isHorizontalAllowed": true,
             "displayedTitle": "Zona de Campo"
-          },
-          "Stack": {
-            "isHidden": "no",
-            "height": 12,
-            "alignment": "CENTER",
-            "displayedTitle": "Pilha de Efeitos"
           },
           "Hand": {
             "isHidden": "no",
@@ -152,24 +146,24 @@
           },
           "Deck": {
             "isHidden": "no",
-            "height": 15,
+            "height": 19,
             "alignment": "CENTER"
           },
           "Discard": {
             "isHidden": "no",
-            "height": 15,
+            "height": 18,
             "alignment": "CENTER",
             "displayedTitle": "Cemitério"
           },
           "Remove": {
             "isHidden": "no",
-            "height": 18,
+            "height": 19,
             "alignment": "CENTER",
             "displayedTitle": "Banidas"
           },
           "TrapSet": {
             "isHidden": "no",
-            "height": 7.5,
+            "height": 9,
             "alignment": "CENTER",
             "displayedTitle": "Armadilhas Baixadas"
           }
