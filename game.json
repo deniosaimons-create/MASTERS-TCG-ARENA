@@ -189,7 +189,7 @@
   },
   "cards": {
     "dataUrl": "https://deniosaimons-create.github.io/MASTERS-TCG-ARENA/cards.json",
-    "cardBack": "https://deniosaimons-create.github.io/MASTERS-TCG-ARENA/assets/card-back.jpg"
+    "cardBack": "https://deniosaimons-create.github.io/MASTERS-TCG-ARENA/assets/card-back.webp"
   },
   "defaultRessources": {
     "decksUrl": "https://deniosaimons-create.github.io/MASTERS-TCG-ARENA/decks.json"
