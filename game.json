@@ -1,0 +1,174 @@
+{
+  "name": "Masters TCG",
+  "cardRotation": 90,
+  "customHelp": "MASTERS TCG — Regras básicas\nPontos de Vida iniciais: 8000. Mão inicial: 5 cartas. O primeiro jogador compra 1 carta ao iniciar seu primeiro turno.\nDeck: 60 a 80 cartas; máximo de 3 cópias por SN.\nTurno: Fase Inicial (compra e ações principais), Fase de Batalha (cada criatura pode atacar uma vez) e Fase Final.\nUma Invocação Normal por turno, na Fase Inicial ou Final. Magias: Fase Inicial ou Final. Armadilhas: conforme condições da carta, podendo responder em qualquer fase.\nZonas: Monstros, Suporte, Deck, Mão, Cemitério, Campo e Banidas.\nAs cadeias resolvem do último efeito ativado para o primeiro. Respostas podem continuar enquanto houver cartas/efeitos compatíveis.\nAtenção: este texto documenta as regras; as automações avançadas ainda precisam ser implementadas em scripts.",
+  "deckBuilding": {
+    "mainFilters": [
+      "type",
+      "collection",
+      "monsterTyping",
+      "level"
+    ],
+    "formats": [
+      {
+        "title": "Masters TCG — Padrão",
+        "gameplay": "MastersTCG",
+        "deckRuleset": "MastersTCG"
+      }
+    ],
+    "deckRulesets": {
+      "MastersTCG": {
+        "general": {
+          "min": 60,
+          "max": 80,
+          "maxPerCard": 3
+        }
+      }
+    }
+  },
+  "gameplay": {
+    "MastersTCG": {
+      "mulligan": {
+        "startingHandSize": 5
+      },
+      "newTurn": {
+        "drawOnStart": true,
+        "drawPerTurn": 1
+      },
+      "countersStartingValues": [
+        8000
+      ],
+      "sections": {
+        "layout": {
+          "direction": "column",
+          "content": [
+            {
+              "direction": "row",
+              "content": [
+                {
+                  "section": "Monsters",
+                  "style": {
+                    "width": "48%"
+                  }
+                },
+                {
+                  "section": "SupportZone",
+                  "style": {
+                    "width": "32%"
+                  }
+                },
+                {
+                  "section": "FieldZone",
+                  "style": {
+                    "width": "20%"
+                  }
+                }
+              ]
+            },
+            {
+              "direction": "row",
+              "content": [
+                {
+                  "section": "Stack"
+                },
+                {
+                  "section": "Hand"
+                }
+              ]
+            },
+            {
+              "direction": "row",
+              "content": [
+                {
+                  "section": "Deck"
+                },
+                {
+                  "section": "Discard"
+                },
+                {
+                  "section": "Remove"
+                },
+                {
+                  "section": "TrapSet"
+                }
+              ]
+            }
+          ]
+        },
+        "sectionsDict": {
+          "Monsters": {
+            "isHidden": "no",
+            "height": 24,
+            "alignment": "CENTER",
+            "isHorizontalAllowed": true
+          },
+          "SupportZone": {
+            "isHidden": "no",
+            "height": 18,
+            "alignment": "CENTER",
+            "isHorizontalAllowed": true,
+            "displayedTitle": "Zona de Suporte"
+          },
+          "FieldZone": {
+            "isHidden": "no",
+            "height": 18,
+            "alignment": "CENTER",
+            "isHorizontalAllowed": true,
+            "displayedTitle": "Zona de Campo"
+          },
+          "Stack": {
+            "isHidden": "no",
+            "height": 12,
+            "alignment": "CENTER",
+            "displayedTitle": "Pilha de Efeitos"
+          },
+          "Hand": {
+            "isHidden": "no",
+            "height": 22,
+            "alignment": "CENTER"
+          },
+          "Deck": {
+            "isHidden": "yes",
+            "height": 18,
+            "alignment": "DECK"
+          },
+          "Discard": {
+            "isHidden": "no",
+            "height": 18,
+            "alignment": "DECK",
+            "displayedTitle": "Cemitério"
+          },
+          "Remove": {
+            "isHidden": "no",
+            "height": 18,
+            "alignment": "DECK",
+            "displayedTitle": "Banidas"
+          },
+          "TrapSet": {
+            "isHidden": "yes",
+            "height": 16,
+            "alignment": "CENTER",
+            "displayedTitle": "Armadilhas Baixadas"
+          }
+        },
+        "autoPlayFromHand": {
+          "Monstro Efeito": "Monsters",
+          "Monstro Normal": "Monsters",
+          "Magia": "Stack",
+          "Armadilha": "TrapSet"
+        },
+        "autoPlayFromStack": {
+          "Magia": "Discard",
+          "Armadilha": "Discard"
+        }
+      }
+    }
+  },
+  "cards": {
+    "dataUrl": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/cards.json",
+    "cardBack": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/card-back.jpg"
+  },
+  "defaultRessources": {
+    "decksUrl": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/decks.json"
+  }
+}

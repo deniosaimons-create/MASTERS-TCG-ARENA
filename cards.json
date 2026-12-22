@@ -1,0 +1,1396 @@
+{
+  "SN-4TNK9CP": {
+    "id": "SN-4TNK9CP",
+    "face": {
+      "front": {
+        "name": "Aprendiz do Último Selo",
+        "type": "Monstro Efeito",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-4TNK9CP.jpg"
+      }
+    },
+    "name": "Aprendiz do Último Selo",
+    "type": "Monstro Efeito",
+    "cost": 0,
+    "sn": "SN-4TNK9CP",
+    "collection": "Crônicas da Magia",
+    "monsterTyping": "Bruxo",
+    "level": 4,
+    "effect": "Ganhe 200 pontos de vida quando um monstro do seu campo for enviado ao cemitério.",
+    "points": 1300,
+    "edition": "1º Edição",
+    "createdAt": "2026-12-16",
+    "flavor": "Segurei até o fim os ensinos do meu mestre."
+  },
+  "SN-JWJS4WX": {
+    "id": "SN-JWJS4WX",
+    "face": {
+      "front": {
+        "name": "Cão Selvagem de Âmbar",
+        "type": "Monstro Efeito",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-JWJS4WX.jpg"
+      }
+    },
+    "name": "Cão Selvagem de Âmbar",
+    "type": "Monstro Efeito",
+    "cost": 0,
+    "sn": "SN-JWJS4WX",
+    "collection": "Grande Masmorra",
+    "monsterTyping": "Besta",
+    "level": 3,
+    "effect": "Quando esta carta for destruída, escolha um monstro do seu deck e coloque-o no topo.",
+    "points": 1100,
+    "edition": "1º Edição",
+    "createdAt": "2026-12-16",
+    "flavor": "Criaturas nascidas da seiva cristalizada da árvore da vida."
+  },
+  "SN-CSFH5NU": {
+    "id": "SN-CSFH5NU",
+    "face": {
+      "front": {
+        "name": "Comandante Real",
+        "type": "Monstro Efeito",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-CSFH5NU.jpg"
+      }
+    },
+    "name": "Comandante Real",
+    "type": "Monstro Efeito",
+    "cost": 0,
+    "sn": "SN-CSFH5NU",
+    "collection": "Grande Masmorra",
+    "monsterTyping": "Guerreiro",
+    "level": 4,
+    "effect": "Sempre que esta carta for escolhida como alvo de um ataque, reduza os pontos do monstro atacante em 200 pontos até o fim do turno.",
+    "points": 1400,
+    "edition": "1º Edição",
+    "createdAt": "2026-12-16",
+    "flavor": "Não se apresse em me enfrentar, sua morte não poderá ser adiada."
+  },
+  "SN-VMV7RLT": {
+    "id": "SN-VMV7RLT",
+    "face": {
+      "front": {
+        "name": "Confusão Interna",
+        "type": "Magia",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-VMV7RLT.jpg"
+      }
+    },
+    "name": "Confusão Interna",
+    "type": "Magia",
+    "cost": 0,
+    "sn": "SN-VMV7RLT",
+    "collection": "Grande Masmorra",
+    "monsterTyping": "Encantamento",
+    "effect": "Se o oponente possuir mais de um monstro, escolha um deles para atacar o próprio campo. Havendo diferença de pontos os monstros não serão destruídos, mas o oponente sofre o dano da diferença entre eles.",
+    "edition": "1º Edição",
+    "createdAt": "2026-12-16",
+    "flavor": "Dividir e conquistar."
+  },
+  "SN-4D8FBX6": {
+    "id": "SN-4D8FBX6",
+    "face": {
+      "front": {
+        "name": "Flecha do Crepúsculo",
+        "type": "Magia",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-4D8FBX6.jpg"
+      }
+    },
+    "name": "Flecha do Crepúsculo",
+    "type": "Magia",
+    "cost": 0,
+    "sn": "SN-4D8FBX6",
+    "collection": "Grande Masmorra",
+    "monsterTyping": "Artefato",
+    "effect": "Havendo um monstro tripo guerreiro em campo, você pode causar 200 pontos de dano direto ao oponente.",
+    "edition": "1º Edição",
+    "createdAt": "2026-12-16",
+    "flavor": "Flecha da lua vermelha, sempre acerta o seu alvo."
+  },
+  "SN-9ZW2L6T": {
+    "id": "SN-9ZW2L6T",
+    "face": {
+      "front": {
+        "name": "Dedo-Leve",
+        "type": "Monstro Efeito",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-9ZW2L6T.jpg"
+      }
+    },
+    "name": "Dedo-Leve",
+    "type": "Monstro Efeito",
+    "cost": 0,
+    "sn": "SN-9ZW2L6T",
+    "collection": "Grande Masmorra",
+    "monsterTyping": "Goblin",
+    "level": 1,
+    "effect": "Uma vez por turno, compre uma carta extra.",
+    "points": 500,
+    "edition": "1º Edição",
+    "createdAt": "2026-12-16",
+    "flavor": "Achado não é roubado e se for eu corro rápido."
+  },
+  "SN-2ZCZSKS": {
+    "id": "SN-2ZCZSKS",
+    "face": {
+      "front": {
+        "name": "Guerreiro Corajoso",
+        "type": "Monstro Efeito",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-2ZCZSKS.jpg"
+      }
+    },
+    "name": "Guerreiro Corajoso",
+    "type": "Monstro Efeito",
+    "cost": 0,
+    "sn": "SN-2ZCZSKS",
+    "collection": "Grande Masmorra",
+    "monsterTyping": "Guerreiro",
+    "level": 5,
+    "effect": "Durante a fase de batalha do oponente, você pode obrigá-lo a atacar esta carta. Se ela for destruída, cause 1/4 dos pontos do monstro atacante direto a vida do oponente.",
+    "points": 1500,
+    "edition": "1º Edição",
+    "createdAt": "2026-12-16",
+    "flavor": "Avante em nosso forte contra-ataque."
+  },
+  "SN-7H9SAB8": {
+    "id": "SN-7H9SAB8",
+    "face": {
+      "front": {
+        "name": "Lanterna da Proteção",
+        "type": "Magia",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-7H9SAB8.jpg"
+      }
+    },
+    "name": "Lanterna da Proteção",
+    "type": "Magia",
+    "cost": 0,
+    "sn": "SN-7H9SAB8",
+    "collection": "Crônicas da Magia",
+    "monsterTyping": "Artefato",
+    "effect": "Enquanto esta carta estiver em campo os monstros em modo de defesa do seu campo recebem 200 pontos.",
+    "edition": "1º Edição",
+    "createdAt": "2026-12-16",
+    "flavor": "Sua luz protege e fortalece os seres que aqui habitam."
+  },
+  "SN-GBFAFKZ": {
+    "id": "SN-GBFAFKZ",
+    "face": {
+      "front": {
+        "name": "O Cavaleiro Errante",
+        "type": "Monstro Normal",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-GBFAFKZ.jpg"
+      }
+    },
+    "name": "O Cavaleiro Errante",
+    "type": "Monstro Normal",
+    "cost": 0,
+    "sn": "SN-GBFAFKZ",
+    "collection": "Grande Masmorra",
+    "monsterTyping": "Guerreiro",
+    "level": 4,
+    "points": 1400,
+    "edition": "1º Edição",
+    "createdAt": "2026-12-16",
+    "flavor": "Corajoso guerreiro, que vagas sem destino pelos vales desolados da terra, coberto pelo manto da memória do que um dia foi teu reino. “Carregarei eternamente a honra de servir aos meus.”"
+  },
+  "SN-V5GBS8D": {
+    "id": "SN-V5GBS8D",
+    "face": {
+      "front": {
+        "name": "O Elfo Arqueiro",
+        "type": "Monstro Normal",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-V5GBS8D.jpg"
+      }
+    },
+    "name": "O Elfo Arqueiro",
+    "type": "Monstro Normal",
+    "cost": 0,
+    "sn": "SN-V5GBS8D",
+    "collection": "Grande Masmorra",
+    "monsterTyping": "Guerreiro",
+    "level": 4,
+    "points": 1400,
+    "edition": "1º Edição",
+    "createdAt": "2026-12-16",
+    "flavor": "Habilidoso elfo, cuja beleza engana seus inimigos escondendo seu verdadeiro poder. “Seguir com cautela e destreza me levará a vitória.”"
+  },
+  "SN-7NPUA84": {
+    "id": "SN-7NPUA84",
+    "face": {
+      "front": {
+        "name": "O Minotauro",
+        "type": "Monstro Normal",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-7NPUA84.jpg"
+      }
+    },
+    "name": "O Minotauro",
+    "type": "Monstro Normal",
+    "cost": 0,
+    "sn": "SN-7NPUA84",
+    "collection": "Fúria Mítica",
+    "monsterTyping": "Besta",
+    "level": 7,
+    "points": 2300,
+    "edition": "1º Edição",
+    "createdAt": "2026-12-16",
+    "flavor": "Corram para todos os lados, onde estiverem eu vou encontrar."
+  },
+  "SN-WMX55BC": {
+    "id": "SN-WMX55BC",
+    "face": {
+      "front": {
+        "name": "Porta-Estandarte Real",
+        "type": "Monstro Efeito",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-WMX55BC.jpg"
+      }
+    },
+    "name": "Porta-Estandarte Real",
+    "type": "Monstro Efeito",
+    "cost": 0,
+    "sn": "SN-WMX55BC",
+    "collection": "Grande Masmorra",
+    "monsterTyping": "Guerreiro",
+    "level": 3,
+    "effect": "Enquanto você controlar outro monstro tipo Guerreiro, esta carta recebe 200 pontos.",
+    "points": 1100,
+    "edition": "1º Edição",
+    "createdAt": "2026-12-16",
+    "flavor": "Que tremam os reinos diante do nosso exército."
+  },
+  "SN-4TULR3B": {
+    "id": "SN-4TULR3B",
+    "face": {
+      "front": {
+        "name": "Portal da Esperança",
+        "type": "Magia",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-4TULR3B.jpg"
+      }
+    },
+    "name": "Portal da Esperança",
+    "type": "Magia",
+    "cost": 0,
+    "sn": "SN-4TULR3B",
+    "collection": "Crônicas da Magia",
+    "monsterTyping": "Magia de Campo",
+    "effect": "Durante a fase de batalha, os monstros no seu campo recebem 300 pontos.",
+    "edition": "1º Edição",
+    "createdAt": "2026-12-16",
+    "flavor": "Passagem para nova terra forte e magnífica."
+  },
+  "SN-VCRKL6P": {
+    "id": "SN-VCRKL6P",
+    "face": {
+      "front": {
+        "name": "Senhoria da Floresta",
+        "type": "Monstro Efeito",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-VCRKL6P.jpg"
+      }
+    },
+    "name": "Senhoria da Floresta",
+    "type": "Monstro Efeito",
+    "cost": 0,
+    "sn": "SN-VCRKL6P",
+    "collection": "Misterioso Mundo",
+    "monsterTyping": "Fada",
+    "level": 4,
+    "effect": "Uma vez por turno, ganhe 300 pontos de vida por ada monstro tributado.",
+    "points": 1300,
+    "edition": "1º Edição",
+    "createdAt": "2026-12-17",
+    "flavor": "Me deixe te ajudar a se reerguer."
+  },
+  "SN-RRK2L89": {
+    "id": "SN-RRK2L89",
+    "face": {
+      "front": {
+        "name": "Sentinela de Pedra",
+        "type": "Monstro Normal",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-RRK2L89.jpg"
+      }
+    },
+    "name": "Sentinela de Pedra",
+    "type": "Monstro Normal",
+    "cost": 0,
+    "sn": "SN-RRK2L89",
+    "collection": "Fúria Mítica",
+    "monsterTyping": "Besta",
+    "level": 4,
+    "points": 1400,
+    "edition": "1º Edição",
+    "createdAt": "2026-12-16",
+    "flavor": "Protetor dos vales, criação mágica da floresta sagrada, alimentado com a força vital da natureza. “Meu propósito é proteger.”"
+  },
+  "SN-S2NNWAN": {
+    "id": "SN-S2NNWAN",
+    "face": {
+      "front": {
+        "name": "A Dama do Crepúsculo",
+        "type": "Monstro Efeito",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-S2NNWAN.jpg"
+      }
+    },
+    "name": "A Dama do Crepúsculo",
+    "type": "Monstro Efeito",
+    "cost": 0,
+    "sn": "SN-S2NNWAN",
+    "collection": "Crônicas da Magia",
+    "monsterTyping": "Bruxo",
+    "level": 5,
+    "effect": "Uma vez por turno, você pode escolher um monstro do seu oponente e colocá-lo no seu campo. Os pontos do monstro escolhido são reduzidos pela metade, podendo usá-lo para as ações da partida.",
+    "points": 1700,
+    "edition": "1º Edição",
+    "createdAt": "2026-12-16",
+    "flavor": "Venha para mim meu querido bixinho."
+  },
+  "SN-AZPAV8L": {
+    "id": "SN-AZPAV8L",
+    "face": {
+      "front": {
+        "name": "Contrato de Destruição",
+        "type": "Magia",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-AZPAV8L.jpg"
+      }
+    },
+    "name": "Contrato de Destruição",
+    "type": "Magia",
+    "cost": 0,
+    "sn": "SN-AZPAV8L",
+    "collection": "Crônicas da Magia",
+    "monsterTyping": "Artefato",
+    "effect": "Uma vez por turno, você pode banir três cartas do topo do seu deck para infringir 300 pontos de dadno direto ao oponente.",
+    "edition": "1º Edição",
+    "createdAt": "2026-12-16",
+    "flavor": "Eu assino e conjuro sua destruição."
+  },
+  "SN-TS8F5MY": {
+    "id": "SN-TS8F5MY",
+    "face": {
+      "front": {
+        "name": "Feitiço de Cancelamento",
+        "type": "Armadilha",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-TS8F5MY.jpg"
+      }
+    },
+    "name": "Feitiço de Cancelamento",
+    "type": "Armadilha",
+    "cost": 0,
+    "sn": "SN-TS8F5MY",
+    "collection": "Crônicas da Magia",
+    "monsterTyping": "Anular efeito",
+    "effect": "Havendo um efeito ativo, ou sendo ativado, anule a ação da carta.",
+    "edition": "1º Edição",
+    "createdAt": "2026-12-16",
+    "flavor": "Ninguém poderá me subjugar."
+  },
+  "SN-Z3BGYR2": {
+    "id": "SN-Z3BGYR2",
+    "face": {
+      "front": {
+        "name": "Magia de Equivalência",
+        "type": "Magia",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-Z3BGYR2.jpg"
+      }
+    },
+    "name": "Magia de Equivalência",
+    "type": "Magia",
+    "cost": 0,
+    "sn": "SN-Z3BGYR2",
+    "collection": "Crônicas da Magia",
+    "monsterTyping": "Encantamento",
+    "effect": "Some os pontos atuais de todos os monstros na mesa e distribua igualmente entre cada um deles. Apenas os monstros em campo na ativação permanecem com este efeito.",
+    "edition": "1º Edição",
+    "createdAt": "2026-12-16",
+    "flavor": "Para obter o que deseja é necessário oferecer algo de igual valor."
+  },
+  "SN-UVG9VHC": {
+    "id": "SN-UVG9VHC",
+    "face": {
+      "front": {
+        "name": "Merlin, o Oráculo da Magia",
+        "type": "Monstro Efeito",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-UVG9VHC.jpg"
+      }
+    },
+    "name": "Merlin, o Oráculo da Magia",
+    "type": "Monstro Efeito",
+    "cost": 0,
+    "sn": "SN-UVG9VHC",
+    "collection": "Crônicas da Magia",
+    "monsterTyping": "Bruxo",
+    "level": 8,
+    "effect": "Tribute 2 monstros do seu campo para ativar um efeito: • Todos os jogadores descartam suas mãos, embaralham seus decks e compram a quantidade descartada. • Descarte +3 cartas suas para escolher 3 cartas da mão do oponente para enviar ao cemitério.",
+    "points": 1400,
+    "edition": "1º Edição",
+    "createdAt": "2026-12-16",
+    "flavor": "Nenhum trono é mais forte que a palavra que o antecede. E eu já disse a minha."
+  },
+  "SN-EFPVHGG": {
+    "id": "SN-EFPVHGG",
+    "face": {
+      "front": {
+        "name": "Recolher das Cinzas",
+        "type": "Magia",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-EFPVHGG.jpg"
+      }
+    },
+    "name": "Recolher das Cinzas",
+    "type": "Magia",
+    "cost": 0,
+    "sn": "SN-EFPVHGG",
+    "collection": "Crônicas da Magia",
+    "monsterTyping": "Anular efeito",
+    "effect": "Escolha uma carta do seu cemitério e coloque na sua mão.",
+    "edition": "1° Edição",
+    "createdAt": "2026-12-16",
+    "flavor": "Das cinzas de volta para as minhas mãos"
+  },
+  "SN-D2NGCMM": {
+    "id": "SN-D2NGCMM",
+    "face": {
+      "front": {
+        "name": "Retaliação Imediata",
+        "type": "Armadilha",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-D2NGCMM.jpg"
+      }
+    },
+    "name": "Retaliação Imediata",
+    "type": "Armadilha",
+    "cost": 0,
+    "sn": "SN-D2NGCMM",
+    "collection": "Crônicas da Magia",
+    "monsterTyping": "Contra ataque",
+    "effect": "Ataque-me se for ousado o suficiente para desejar sua morte.",
+    "edition": "1° Edição",
+    "createdAt": "2026-12-16",
+    "flavor": "A melhor defesa é o ataque."
+  },
+  "SN-P6P6RY4": {
+    "id": "SN-P6P6RY4",
+    "face": {
+      "front": {
+        "name": "Alpha Dominion Zero",
+        "type": "Monstro Efeito",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-P6P6RY4.jpg"
+      }
+    },
+    "name": "Alpha Dominion Zero",
+    "type": "Monstro Efeito",
+    "cost": 0,
+    "sn": "SN-P6P6RY4",
+    "collection": "Destruição Cibernética",
+    "monsterTyping": "Máquina Guerreiro",
+    "level": 10,
+    "effect": "Invoque por efeito de \"Conexão Cibernética\". Recebe 100 pontos para cada monstro tipo Máquina no seu cemitério. Pode realizar dois ataques.",
+    "points": 3000,
+    "edition": "1º Edição",
+    "createdAt": "2026-12-16",
+    "flavor": "Protocolo de Sincronização finalizado. Liberar!"
+  },
+  "SN-KMPLAW2": {
+    "id": "SN-KMPLAW2",
+    "face": {
+      "front": {
+        "name": "Barragem de Emergência",
+        "type": "Armadilha",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-KMPLAW2.jpg"
+      }
+    },
+    "name": "Barragem de Emergência",
+    "type": "Armadilha",
+    "cost": 0,
+    "sn": "SN-KMPLAW2",
+    "collection": "Destruição Cibernética",
+    "monsterTyping": "Troca de pontos",
+    "effect": "Se um monstro tipo Máquina em modo de ataque for alvo do oponente, mude-o para modo de defesa e este recebe 300 pontos até o fim do turno.",
+    "edition": "1º Edição",
+    "createdAt": "2026-12-17",
+    "flavor": "Problemas extremos pedem soluções extremas."
+  },
+  "SN-5NMJDF8": {
+    "id": "SN-5NMJDF8",
+    "face": {
+      "front": {
+        "name": "Catador de Recursos",
+        "type": "Monstro Normal",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-5NMJDF8.jpg"
+      }
+    },
+    "name": "Catador de Recursos",
+    "type": "Monstro Normal",
+    "cost": 0,
+    "sn": "SN-5NMJDF8",
+    "collection": "Destruição Cibernética",
+    "monsterTyping": "Máquina",
+    "level": 1,
+    "points": 500,
+    "edition": "1º Edição",
+    "createdAt": "2026-12-17",
+    "flavor": "Robôs produzidos para coleta de recursos em ambientes de difícil acesso. Diretriz primária: Coletar, armazenar e produzir."
+  },
+  "SN-5D2M9HB": {
+    "id": "SN-5D2M9HB",
+    "face": {
+      "front": {
+        "name": "Choque Cibernético",
+        "type": "Armadilha",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-5D2M9HB.jpg"
+      }
+    },
+    "name": "Choque Cibernético",
+    "type": "Armadilha",
+    "cost": 0,
+    "sn": "SN-5D2M9HB",
+    "collection": "Destruição Cibernética",
+    "monsterTyping": "Contra ataque",
+    "effect": "Se um monstro tipo Máquina for alvo de um ataque, negue a ação e coloque o monstro atacante em modo de defesa.",
+    "edition": "1º Edição",
+    "createdAt": "2026-12-17",
+    "flavor": "Ativando protocolo de reversão."
+  },
+  "SN-BW59JD3": {
+    "id": "SN-BW59JD3",
+    "face": {
+      "front": {
+        "name": "Cientista de Montagem",
+        "type": "Monstro Efeito",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-BW59JD3.jpg"
+      }
+    },
+    "name": "Cientista de Montagem",
+    "type": "Monstro Efeito",
+    "cost": 0,
+    "sn": "SN-BW59JD3",
+    "collection": "Destruição Cibernética",
+    "monsterTyping": "Bruxo, Máquina",
+    "level": 4,
+    "effect": "Uma vez por turno, revele a carta no topo do seu deck. Se for um monstro tipo Máquina você pode adicioná-lo à sua mão; caso contrário, embaralhe seu deck.",
+    "points": 1400,
+    "edition": "1º Edição",
+    "createdAt": "2026-12-17",
+    "flavor": "É entediante ser extremamente mais inteligente que você."
+  },
+  "SN-7AVPNBK": {
+    "id": "SN-7AVPNBK",
+    "face": {
+      "front": {
+        "name": "Conexão Cibernética",
+        "type": "Magia",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-7AVPNBK.jpg"
+      }
+    },
+    "name": "Conexão Cibernética",
+    "type": "Magia",
+    "cost": 0,
+    "sn": "SN-7AVPNBK",
+    "collection": "Destruição Cibernética",
+    "monsterTyping": "Magia de Fusão",
+    "effect": "Envie \"Módulo de Conexão A\" e \"Módulo de Conexão B\" ao cemitério como matérias de conexão. Invoque \"Alpha Dominion Zero\" para o campo.",
+    "edition": "1º Edição",
+    "createdAt": "2026-12-17",
+    "flavor": "Iniciar protocolo de sincronização de módulos."
+  },
+  "SN-YXJ4XS2": {
+    "id": "SN-YXJ4XS2",
+    "face": {
+      "front": {
+        "name": "Danificar Código",
+        "type": "Magia",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-YXJ4XS2.jpg"
+      }
+    },
+    "name": "Danificar Código",
+    "type": "Magia",
+    "cost": 0,
+    "sn": "SN-YXJ4XS2",
+    "collection": "Destruição Cibernética",
+    "monsterTyping": "Troca de pontos",
+    "effect": "Escolha um monstro e envie-o para o campo do oponente com pontos zerados. Este não pode ser utilizado para nenhuma ação, sofrendo cálculo de dano normal.",
+    "edition": "1º Edição",
+    "createdAt": "2026-12-17",
+    "flavor": "Alterando a matriz do código mestre."
+  },
+  "SN-RCMJ4CQ": {
+    "id": "SN-RCMJ4CQ",
+    "face": {
+      "front": {
+        "name": "Drone de Busca",
+        "type": "Monstro Efeito",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-RCMJ4CQ.jpg"
+      }
+    },
+    "name": "Drone de Busca",
+    "type": "Monstro Efeito",
+    "cost": 0,
+    "sn": "SN-RCMJ4CQ",
+    "collection": "Destruição Cibernética",
+    "monsterTyping": "Máquina",
+    "level": 2,
+    "effect": "Se este monstro for para o cemitério, escolha uma carta de lá e coloque na sua mão.",
+    "points": 700,
+    "edition": "1º Edição",
+    "createdAt": "2026-12-17",
+    "flavor": "Tropa de reconhecimento e recuperação de recursos."
+  },
+  "SN-GBVSD4P": {
+    "id": "SN-GBVSD4P",
+    "face": {
+      "front": {
+        "name": "Espada de Energia",
+        "type": "Magia",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-GBVSD4P.jpg"
+      }
+    },
+    "name": "Espada de Energia",
+    "type": "Magia",
+    "cost": 0,
+    "sn": "SN-GBVSD4P",
+    "collection": "Destruição Cibernética",
+    "monsterTyping": "Equipamento",
+    "effect": "Equipe a um monstro tipo Máquina, enquanto esta carta estiver em campo ele recebe 300 pontos.",
+    "edition": "1º Edição",
+    "createdAt": "2026-12-17",
+    "flavor": "Capaz de cortar qualquer material conhecido pela ciência."
+  },
+  "SN-UQA534U": {
+    "id": "SN-UQA534U",
+    "face": {
+      "front": {
+        "name": "Exoesqueleto",
+        "type": "Magia",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-UQA534U.jpg"
+      }
+    },
+    "name": "Exoesqueleto",
+    "type": "Magia",
+    "cost": 0,
+    "sn": "SN-UQA534U",
+    "collection": "Destruição Cibernética",
+    "monsterTyping": "Equipamento",
+    "effect": "Equipe a um monstro, enquanto esta carta estiver em campo ele recebe 150 pontos.",
+    "edition": "1º Edição",
+    "createdAt": "2026-12-17",
+    "flavor": "Protótipo de suporte aos movimentos do corpo."
+  },
+  "SN-3HKVK8K": {
+    "id": "SN-3HKVK8K",
+    "face": {
+      "front": {
+        "name": "Unidade Básica de Combate",
+        "type": "Monstro Normal",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-3HKVK8K.jpg"
+      }
+    },
+    "name": "Unidade Básica de Combate",
+    "type": "Monstro Normal",
+    "cost": 0,
+    "sn": "SN-3HKVK8K",
+    "collection": "Destruição Cibernética",
+    "monsterTyping": "Máquina",
+    "level": 3,
+    "points": 1100,
+    "edition": "1º Edição",
+    "createdAt": "2026-12-17",
+    "flavor": "Robôs produzidos em grande escala para frente de combate. Diretriz primária: Atacar, atacar, atacar."
+  },
+  "SN-X85EX8B": {
+    "id": "SN-X85EX8B",
+    "face": {
+      "front": {
+        "name": "Linha W9",
+        "type": "Monstro Efeito",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-X85EX8B.jpg"
+      }
+    },
+    "name": "Linha W9",
+    "type": "Monstro Efeito",
+    "cost": 0,
+    "sn": "SN-X85EX8B",
+    "collection": "Destruição Cibernética",
+    "monsterTyping": "Besta, Máquina",
+    "level": 4,
+    "effect": "Quando um monstro tipo Máquina for invocado, esta carta recebe 300 pontos até o fim do turno.",
+    "points": 1300,
+    "edition": "1º Edição",
+    "createdAt": "2026-12-17",
+    "flavor": "Diretriz primária: Caçar."
+  },
+  "SN-BYHQPJJ": {
+    "id": "SN-BYHQPJJ",
+    "face": {
+      "front": {
+        "name": "Força Delta",
+        "type": "Monstro Efeito",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-BYHQPJJ.jpg"
+      }
+    },
+    "name": "Força Delta",
+    "type": "Monstro Efeito",
+    "cost": 0,
+    "sn": "SN-BYHQPJJ",
+    "collection": "Destruição Cibernética",
+    "monsterTyping": "Máquina, Guerreiro",
+    "level": 7,
+    "effect": "Tribute um monstro do seu campo para invocá-lo. Se \"Força Gamma\" estiver em campo, esta carta ganha 300 pontos.",
+    "points": 2000,
+    "edition": "1º Edição",
+    "createdAt": "2026-12-18",
+    "flavor": "Prepare-se para sua destruição!"
+  },
+  "SN-Q5WUDC8": {
+    "id": "SN-Q5WUDC8",
+    "face": {
+      "front": {
+        "name": "Força Gamma",
+        "type": "Monstro Efeito",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-Q5WUDC8.jpg"
+      }
+    },
+    "name": "Força Gamma",
+    "type": "Monstro Efeito",
+    "cost": 0,
+    "sn": "SN-Q5WUDC8",
+    "collection": "Destruição Cibernética",
+    "monsterTyping": "Máquina, Guerreiro",
+    "level": 7,
+    "effect": "Tribute um monstro do seu campo para invocá-lo. Se \"Força Delta\" estiver em campo, esta carta ganha 300 pontos.",
+    "points": 2000,
+    "edition": "1º Edição",
+    "createdAt": "2026-12-18",
+    "flavor": "Eu vou adorar ver você tentar!"
+  },
+  "SN-UR5ULQQ": {
+    "id": "SN-UR5ULQQ",
+    "face": {
+      "front": {
+        "name": "Módulo de Sobrevivência",
+        "type": "Monstro Normal",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-UR5ULQQ.jpg"
+      }
+    },
+    "name": "Módulo de Sobrevivência",
+    "type": "Monstro Normal",
+    "cost": 0,
+    "sn": "SN-UR5ULQQ",
+    "collection": "Destruição Cibernética",
+    "monsterTyping": "Máquina",
+    "level": 1,
+    "points": 500,
+    "edition": "1º Edição",
+    "createdAt": "2026-12-18",
+    "flavor": "O núcleo central de todas as máquinas criadas. Energia condensada em um núcleo de energia."
+  },
+  "SN-PDNNDKS": {
+    "id": "SN-PDNNDKS",
+    "face": {
+      "front": {
+        "name": "Núcleo de Aceleração",
+        "type": "Magia",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-PDNNDKS.jpg"
+      }
+    },
+    "name": "Núcleo de Aceleração",
+    "type": "Magia",
+    "cost": 0,
+    "sn": "SN-PDNNDKS",
+    "collection": "Destruição Cibernética",
+    "monsterTyping": "Troca de pontos",
+    "effect": "Escolha um monstro Máquina que você controla. Ele recebe 400 pontos até o fim do turno.",
+    "edition": "1º Edição",
+    "createdAt": "2026-12-18",
+    "flavor": "Um aparato de energia de alta voltagem."
+  },
+  "SN-EMM9CWU": {
+    "id": "SN-EMM9CWU",
+    "face": {
+      "front": {
+        "name": "O Cientista Louco",
+        "type": "Monstro Efeito",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-EMM9CWU.jpg"
+      }
+    },
+    "name": "O Cientista Louco",
+    "type": "Monstro Efeito",
+    "cost": 0,
+    "sn": "SN-EMM9CWU",
+    "collection": "Destruição Cibernética",
+    "monsterTyping": "Bruxo, Máquina",
+    "level": 4,
+    "effect": "Uma vez por turno, você pode trocar o tipo atual de um monstro na mesa.",
+    "points": 1400,
+    "edition": "1º Edição",
+    "createdAt": "2026-12-18",
+    "flavor": "Nunca é demais brincar um pouquinho com a ciência."
+  },
+  "SN-4H7X8MC": {
+    "id": "SN-4H7X8MC",
+    "face": {
+      "front": {
+        "name": "Protocolo Antivírus",
+        "type": "Armadilha",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-4H7X8MC.jpg"
+      }
+    },
+    "name": "Protocolo Antivírus",
+    "type": "Armadilha",
+    "cost": 0,
+    "sn": "SN-4H7X8MC",
+    "collection": "Destruição Cibernética",
+    "monsterTyping": "Anular efeito",
+    "effect": "Se um ou mais monstros tipo Máquina no seu campo forem alvos de um efeito, negue a aplicação e envie a carta para o cemitério.",
+    "edition": "1º Edição",
+    "createdAt": "2026-12-18",
+    "flavor": "Relatório de sistema: A ameaça foi eliminada."
+  },
+  "SN-5JQ4XA3": {
+    "id": "SN-5JQ4XA3",
+    "face": {
+      "front": {
+        "name": "Protocolo de Telemetria",
+        "type": "Magia",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-5JQ4XA3.jpg"
+      }
+    },
+    "name": "Protocolo de Telemetria",
+    "type": "Magia",
+    "cost": 0,
+    "sn": "SN-5JQ4XA3",
+    "collection": "Destruição Cibernética",
+    "monsterTyping": "Comprar carta",
+    "effect": "Veja três cartas no topo do seu deck. Se uma delas for um monstro tipo Máquina você pode colocá-la na sua mão; Caso contrário, devolva e embaralhe seu deck.",
+    "edition": "1º Edição",
+    "createdAt": "2026-12-21",
+    "flavor": "Scanner de alta precisão ativado. Iniciando varredura."
+  },
+  "SN-CQPAKZP": {
+    "id": "SN-CQPAKZP",
+    "face": {
+      "front": {
+        "name": "Raptor HK9",
+        "type": "Monstro Efeito",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-CQPAKZP.jpg"
+      }
+    },
+    "name": "Raptor HK9",
+    "type": "Monstro Efeito",
+    "cost": 0,
+    "sn": "SN-CQPAKZP",
+    "collection": "Destruição Cibernética",
+    "monsterTyping": "Máquina",
+    "level": 4,
+    "effect": "Ao ser destruído, invoque da sua mão ou do seu deck uma carta \"Módulo de Sobreviência\".",
+    "points": 1400,
+    "edition": "1º Edição",
+    "createdAt": "2026-12-21",
+    "flavor": "Pronto para o combate."
+  },
+  "SN-JE7NXS7": {
+    "id": "SN-JE7NXS7",
+    "face": {
+      "front": {
+        "name": "Ruptura U-215",
+        "type": "Monstro Efeito",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-JE7NXS7.jpg"
+      }
+    },
+    "name": "Ruptura U-215",
+    "type": "Monstro Efeito",
+    "cost": 0,
+    "sn": "SN-JE7NXS7",
+    "collection": "Destruição Cibernética",
+    "monsterTyping": "Máquina",
+    "level": 4,
+    "effect": "Pode realizar um segundo ataque de 1/4 de dano direto.",
+    "points": 1300,
+    "edition": "1º Edição",
+    "createdAt": "2026-12-21",
+    "flavor": "Tente me alcançar, será derrotado sem perceber."
+  },
+  "SN-X29JLWW": {
+    "id": "SN-X29JLWW",
+    "face": {
+      "front": {
+        "name": "Sentinela de Combate",
+        "type": "Monstro Efeito",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-X29JLWW.jpg"
+      }
+    },
+    "name": "Sentinela de Combate",
+    "type": "Monstro Efeito",
+    "cost": 0,
+    "sn": "SN-X29JLWW",
+    "collection": "Destruição Cibernética",
+    "monsterTyping": "Máquina",
+    "level": 8,
+    "effect": "Destrua um monstro do oponente para ativar o efeito. Compre uma carta, se for um monstro, bana do jogo e cause 120 pontos de dano direto ao oponente; Caso contrário devolva e embaralhe seu deck.",
+    "points": 2400,
+    "edition": "1º Edição",
+    "createdAt": "2026-12-21",
+    "flavor": "Ordem recebida, iniciar aniquilação."
+  },
+  "SN-8RDHRZ7": {
+    "id": "SN-8RDHRZ7",
+    "face": {
+      "front": {
+        "name": "O Necromante",
+        "type": "Monstro Efeito",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-8RDHRZ7.jpg"
+      }
+    },
+    "name": "O Necromante",
+    "type": "Monstro Efeito",
+    "cost": 0,
+    "sn": "SN-8RDHRZ7",
+    "collection": "Era dos Reanimados",
+    "monsterTyping": "Bruxo",
+    "level": 6,
+    "effect": "Invoque um monstro direto do cemitério. Os pontos desta carta, assim como os do monstro invocado serão reduzidos pela metade e seus efeitos não podem ser ativados.",
+    "points": 2000,
+    "edition": "Edição Limitada",
+    "createdAt": "2026-12-21",
+    "flavor": "Pelos poderes ancestrais, eu te convoco!"
+  },
+  "SN-QJAVQ98": {
+    "id": "SN-QJAVQ98",
+    "face": {
+      "front": {
+        "name": "O Necromante",
+        "type": "Monstro Efeito",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-QJAVQ98.jpg"
+      }
+    },
+    "name": "O Necromante",
+    "type": "Monstro Efeito",
+    "cost": 0,
+    "sn": "SN-QJAVQ98",
+    "collection": "Era dos Reanimados",
+    "monsterTyping": "Bruxo",
+    "level": 6,
+    "effect": "Invoque um monstro direto do cemitério. Os pontos desta carta, assim como os do monstro invocado serão reduzidos pela metade e seus efeitos não podem ser ativados.",
+    "points": 2000,
+    "edition": "1º Edição",
+    "createdAt": "2026-12-16",
+    "flavor": "Pelos poderes ancestrais, eu te convoco!"
+  },
+  "SN-LTQDEFE": {
+    "id": "SN-LTQDEFE",
+    "face": {
+      "front": {
+        "name": "Revoada dos Reanimados",
+        "type": "Magia",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-LTQDEFE.jpg"
+      }
+    },
+    "name": "Revoada dos Reanimados",
+    "type": "Magia",
+    "cost": 0,
+    "sn": "SN-LTQDEFE",
+    "collection": "Era dos Reanimados",
+    "monsterTyping": "Encantamento",
+    "effect": "Escolha um monstro do seu cemitério e invoque-o para o campo, se ele for de nível cinco ou maior descarte duas cartas e ele fica em posição de defesa atacando apenas no seu próximo turno.",
+    "edition": "1° Edição",
+    "createdAt": "2026-12-16",
+    "flavor": "Ergam-se meus bonecos desanimados."
+  },
+  "SN-LK869YZ": {
+    "id": "SN-LK869YZ",
+    "face": {
+      "front": {
+        "name": "Ataque Inesperado",
+        "type": "Armadilha",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-LK869YZ.jpg"
+      }
+    },
+    "name": "Ataque Inesperado",
+    "type": "Armadilha",
+    "cost": 0,
+    "sn": "SN-LK869YZ",
+    "collection": "Grande Masmorra",
+    "monsterTyping": "Causar dano",
+    "effect": "Se um monstro for destruído em um ataque, cause metade da diferença recebida aos pontos de vida do oponente.",
+    "edition": "1° Edição",
+    "createdAt": "2026-12-16",
+    "flavor": "Um ataque a espreita da conquista"
+  },
+  "SN-Q2ZBB78": {
+    "id": "SN-Q2ZBB78",
+    "face": {
+      "front": {
+        "name": "Elixir da Fera",
+        "type": "Magia",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-Q2ZBB78.jpg"
+      }
+    },
+    "name": "Elixir da Fera",
+    "type": "Magia",
+    "cost": 0,
+    "sn": "SN-Q2ZBB78",
+    "collection": "Grande Masmorra",
+    "monsterTyping": "Artefato",
+    "effect": "Escolha um monstro em campo para receber 150 pontos.",
+    "edition": "1º Edição",
+    "createdAt": "2026-12-16",
+    "flavor": "Criado a partir do sangue das feras mágicas e das águas dos rios sagrados."
+  },
+  "SN-TSJUBJQ": {
+    "id": "SN-TSJUBJQ",
+    "face": {
+      "front": {
+        "name": "Missão de Reconhecimento",
+        "type": "Magia",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-TSJUBJQ.jpg"
+      }
+    },
+    "name": "Missão de Reconhecimento",
+    "type": "Magia",
+    "cost": 0,
+    "sn": "SN-TSJUBJQ",
+    "collection": "Grande Masmorra",
+    "monsterTyping": "Comprar carta",
+    "effect": "Se seu oponente controlar mais monstros que você, compre uma carta extra.",
+    "edition": "1° Edição",
+    "createdAt": "2026-12-16",
+    "flavor": "Uma retirada estratégica para um passo mais certeiro."
+  },
+  "SN-D87KTY3": {
+    "id": "SN-D87KTY3",
+    "face": {
+      "front": {
+        "name": "Caçador da Lua",
+        "type": "Monstro Efeito",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-D87KTY3.jpg"
+      }
+    },
+    "name": "Caçador da Lua",
+    "type": "Monstro Efeito",
+    "cost": 0,
+    "sn": "SN-D87KTY3",
+    "collection": "Misterioso Mundo",
+    "monsterTyping": "Morto-vivo",
+    "level": 7,
+    "effect": "Descarte 3 cartas da sua mão para ativar o efeito. Seu oponente perde 150 pontos de vida e os passa para você.",
+    "points": 2000,
+    "edition": "1º Edição",
+    "createdAt": "2026-12-16",
+    "flavor": "Eu preciso saciar a minha fome."
+  },
+  "SN-UC9HMPL": {
+    "id": "SN-UC9HMPL",
+    "face": {
+      "front": {
+        "name": "Espantalho Enfeitiçado",
+        "type": "Monstro Normal",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-UC9HMPL.jpg"
+      }
+    },
+    "name": "Espantalho Enfeitiçado",
+    "type": "Monstro Normal",
+    "cost": 0,
+    "sn": "SN-UC9HMPL",
+    "collection": "Misterioso Mundo",
+    "monsterTyping": "Besta",
+    "level": 4,
+    "points": 1400,
+    "edition": "Edição Limitada"
+  },
+  "SN-9YXB5MJ": {
+    "id": "SN-9YXB5MJ",
+    "face": {
+      "front": {
+        "name": "O Palhaço Silencioso",
+        "type": "Monstro Efeito",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-9YXB5MJ.jpg"
+      }
+    },
+    "name": "O Palhaço Silencioso",
+    "type": "Monstro Efeito",
+    "cost": 0,
+    "sn": "SN-9YXB5MJ",
+    "collection": "Misterioso Mundo",
+    "monsterTyping": "Bruxo",
+    "level": 1,
+    "effect": "Uma vez por turno, você pode escolher um monstro em campo e espelhar todas as características originais dele. Esta carta se torna uma cópia do monstro escolhido até o fim do turno.",
+    "points": 0,
+    "edition": "Edição Limitada"
+  },
+  "SN-QDGQASM": {
+    "id": "SN-QDGQASM",
+    "face": {
+      "front": {
+        "name": "Doutor Chronos",
+        "type": "Monstro Efeito",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-QDGQASM.jpg"
+      }
+    },
+    "name": "Doutor Chronos",
+    "type": "Monstro Efeito",
+    "cost": 0,
+    "sn": "SN-QDGQASM",
+    "collection": "Senhores do Tempo",
+    "monsterTyping": "Bruxo",
+    "level": 7,
+    "effect": "Escolha uma ação do seu próximo turno para realizar no atual. Esta ação não poderá ser realizada no seu próximo turno.",
+    "points": 2100,
+    "edition": "Edição Limitada"
+  },
+  "SN-RHCUPNJ": {
+    "id": "SN-RHCUPNJ",
+    "face": {
+      "front": {
+        "name": "Tributo pelo Futuro",
+        "type": "Magia",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-RHCUPNJ.jpg"
+      }
+    },
+    "name": "Tributo pelo Futuro",
+    "type": "Magia",
+    "cost": 0,
+    "sn": "SN-RHCUPNJ",
+    "collection": "Senhores do Tempo",
+    "monsterTyping": "Encantamento",
+    "effect": "Uma vez por turno você pode descartar uma carta e realizar uma ação extra de partida. No seu próximo turno essa ação não poderá ser realizada de nenhuma forma.",
+    "edition": "Edição Limitada"
+  },
+  "SN-RBEJNN3": {
+    "id": "SN-RBEJNN3",
+    "face": {
+      "front": {
+        "name": "Artykhos, o Suspiro do Inverno",
+        "type": "Monstro Efeito",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-RBEJNN3.jpg"
+      }
+    },
+    "name": "Artykhos, o Suspiro do Inverno",
+    "type": "Monstro Efeito",
+    "cost": 0,
+    "sn": "SN-RBEJNN3",
+    "collection": "Tempestade Furiosa",
+    "monsterTyping": "Dragão",
+    "level": 6,
+    "effect": "Uma vez por turno, você pode sacrificar um monstro do seu campo e anular uma ação do oponente no próximo turno dele.",
+    "points": 2000,
+    "edition": "Edição Limitada"
+  },
+  "SN-RLHXL3A": {
+    "id": "SN-RLHXL3A",
+    "face": {
+      "front": {
+        "name": "Fogo Esplendor",
+        "type": "Monstro Normal",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-RLHXL3A.jpg"
+      }
+    },
+    "name": "Fogo Esplendor",
+    "type": "Monstro Normal",
+    "cost": 0,
+    "sn": "SN-RLHXL3A",
+    "collection": "Tempestade Furiosa",
+    "monsterTyping": "Dragão",
+    "level": 5,
+    "points": 1700,
+    "edition": "Edição Limitada"
+  },
+  "SN-AFJRAQH": {
+    "id": "SN-AFJRAQH",
+    "face": {
+      "front": {
+        "name": "Guardião das Ruínas",
+        "type": "Monstro Normal",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-AFJRAQH.jpg"
+      }
+    },
+    "name": "Guardião das Ruínas",
+    "type": "Monstro Normal",
+    "cost": 0,
+    "sn": "SN-AFJRAQH",
+    "collection": "Tempestade Furiosa",
+    "monsterTyping": "Dragão",
+    "level": 4,
+    "points": 1400,
+    "edition": "Edição Limitada"
+  },
+  "SN-3PFLWH7": {
+    "id": "SN-3PFLWH7",
+    "face": {
+      "front": {
+        "name": "Ninho das Feras",
+        "type": "Magia",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-3PFLWH7.jpg"
+      }
+    },
+    "name": "Ninho das Feras",
+    "type": "Magia",
+    "cost": 0,
+    "sn": "SN-3PFLWH7",
+    "collection": "Tempestade Furiosa",
+    "monsterTyping": "Magia de Campo",
+    "effect": "Enquanto esta carta estiver em campo, todos os monstros tipo Dragão recebem 100 pontos.",
+    "edition": "Edição Limitada"
+  },
+  "SN-9TMDTFW": {
+    "id": "SN-9TMDTFW",
+    "face": {
+      "front": {
+        "name": "Nocturnus, o Eclipse",
+        "type": "Monstro Efeito",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-9TMDTFW.jpg"
+      }
+    },
+    "name": "Nocturnus, o Eclipse",
+    "type": "Monstro Efeito",
+    "cost": 0,
+    "sn": "SN-9TMDTFW",
+    "collection": "Tempestade Furiosa",
+    "monsterTyping": "Dragão",
+    "level": 10,
+    "effect": "Uma vez por turno, você pode causar 800 pontos de dano direto ao oponente. Sacrifique um monstro do seu campo ou da sua mão, exceto esta carta, mais 800 do seus pontos de vida pela ativação do efeito.",
+    "points": 2800,
+    "edition": "1° Edição",
+    "createdAt": "2026-12-16",
+    "flavor": "A ruína de seus inimigos será paga com o sopro de sua vida."
+  },
+  "SN-Q2NEAXU": {
+    "id": "SN-Q2NEAXU",
+    "face": {
+      "front": {
+        "name": "Solaris, o Brilho da Manhã",
+        "type": "Monstro Efeito",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-Q2NEAXU.jpg"
+      }
+    },
+    "name": "Solaris, o Brilho da Manhã",
+    "type": "Monstro Efeito",
+    "cost": 0,
+    "sn": "SN-Q2NEAXU",
+    "collection": "Tempestade Furiosa",
+    "monsterTyping": "Dragão",
+    "level": 10,
+    "effect": "Uma vez por turno, cause 800 pontos de dano ao oponente. Envie dois monstros do seu campo mais duas cartas da sua mão por ativar o efeito.",
+    "points": 3000,
+    "edition": "1° Edição",
+    "createdAt": "2026-12-16",
+    "flavor": "A luz revela e purifica o que a escuridão esconde."
+  },
+  "SN-EG3WF84": {
+    "id": "SN-EG3WF84",
+    "face": {
+      "front": {
+        "name": "Throveor, a Tempestade Reluzente",
+        "type": "Monstro Efeito",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-EG3WF84.jpg"
+      }
+    },
+    "name": "Throveor, a Tempestade Reluzente",
+    "type": "Monstro Efeito",
+    "cost": 0,
+    "sn": "SN-EG3WF84",
+    "collection": "Tempestade Furiosa",
+    "monsterTyping": "Dragão",
+    "level": 8,
+    "effect": "Ao destruir um monstro do oponente, se ele ainda tiver outros em campo você pode: sacrificar um monstro do seu campo e escolher um monstro inimigo para causar dano direto igual à diferença de pontos entre ele e esta carta.",
+    "points": 2300,
+    "edition": "Edição Limitada"
+  },
+  "SN-EBGZ45Q": {
+    "id": "SN-EBGZ45Q",
+    "face": {
+      "front": {
+        "name": "Vulkharyon, Senhor dos Vulcões",
+        "type": "Monstro Efeito",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-EBGZ45Q.jpg"
+      }
+    },
+    "name": "Vulkharyon, Senhor dos Vulcões",
+    "type": "Monstro Efeito",
+    "cost": 0,
+    "sn": "SN-EBGZ45Q",
+    "collection": "Tempestade Furiosa",
+    "monsterTyping": "Dragão",
+    "level": 7,
+    "effect": "Ao destruir um monstro em modo de defesa, você pode descartar duas cartas da sua mão para causar dano de diferença.",
+    "points": 2100,
+    "edition": "Edição Limitada"
+  },
+  "SN-6EF92ML": {
+    "id": "SN-6EF92ML",
+    "face": {
+      "front": {
+        "name": "Zynvora, a Tempestade Venenosa",
+        "type": "Monstro Efeito",
+        "cost": 0,
+        "image": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/SN-6EF92ML.jpg"
+      }
+    },
+    "name": "Zynvora, a Tempestade Venenosa",
+    "type": "Monstro Efeito",
+    "cost": 0,
+    "sn": "SN-6EF92ML",
+    "collection": "Tempestade Furiosa",
+    "monsterTyping": "Dragão",
+    "level": 9,
+    "effect": "Cause qualquer dano direto para ativar o efeito. Até essa carta ser destruída, cada inicio de turno do seu oponente ele perde 200 pontos de vida. Você é obrigado a banir 2 cartas do topo do seu deck.",
+    "points": 2600,
+    "edition": "1° Edição",
+    "createdAt": "2026-12-16",
+    "flavor": "Apenas seu suspiro destruiu exércitos inteiros."
+  }
+}
