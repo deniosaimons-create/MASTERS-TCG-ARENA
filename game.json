@@ -126,14 +126,14 @@
           },
           "SupportZone": {
             "isHidden": "no",
-            "height": 9,
+            "height": 7.5,
             "alignment": "CENTER",
             "isHorizontalAllowed": true,
             "displayedTitle": "Zona de Suporte"
           },
           "FieldZone": {
             "isHidden": "no",
-            "height": 18,
+            "height": 15,
             "alignment": "CENTER",
             "isHorizontalAllowed": true,
             "displayedTitle": "Zona de Campo"
@@ -152,24 +152,24 @@
           },
           "Deck": {
             "isHidden": "no",
-            "height": 18,
-            "alignment": "DECK"
+            "height": 15,
+            "alignment": "CENTER"
           },
           "Discard": {
             "isHidden": "no",
-            "height": 18,
-            "alignment": "DECK",
+            "height": 15,
+            "alignment": "CENTER",
             "displayedTitle": "Cemitério"
           },
           "Remove": {
             "isHidden": "no",
             "height": 18,
-            "alignment": "DECK",
+            "alignment": "CENTER",
             "displayedTitle": "Banidas"
           },
           "TrapSet": {
             "isHidden": "no",
-            "height": 9,
+            "height": 7.5,
             "alignment": "CENTER",
             "displayedTitle": "Armadilhas Baixadas"
           }
