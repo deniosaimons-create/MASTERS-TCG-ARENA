@@ -1,7 +1,6 @@
-
 {
   "name": "Masters TCG",
-  "cardRotation": 90,
+  "cardRotation": 45,
   "customHelp": "MASTERS TCG — Regras básicas\nPontos de Vida iniciais: 8000. Mão inicial: 5 cartas. O primeiro jogador compra 1 carta ao iniciar seu primeiro turno.\nDeck: 60 a 80 cartas; máximo de 3 cópias por SN.\nTurno: Fase Inicial (compra e ações principais), Fase de Batalha (cada criatura pode atacar uma vez) e Fase Final.\nUma Invocação Normal por turno, na Fase Inicial ou Final. Magias: Fase Inicial ou Final. Armadilhas: conforme condições da carta, podendo responder em qualquer fase.\nZonas: Monstros, Suporte, Deck, Mão, Cemitério, Campo e Banidas.\nAs cadeias resolvem do último efeito ativado para o primeiro. Respostas podem continuar enquanto houver cartas/efeitos compatíveis.\nAtenção: este texto documenta as regras; as automações avançadas ainda precisam ser implementadas em scripts.",
   "deckBuilding": {
     "mainFilters": [
@@ -53,7 +52,7 @@
                   },
                   "content": [
                     {
-                      "section": "FieldZone"
+                      "section": "Stack"
                     },
                     {
                       "section": "Remove"
@@ -122,20 +121,29 @@
             "isHidden": "no",
             "height": 18,
             "alignment": "CENTER",
-            "isHorizontalAllowed": true
+            "isHorizontalAllowed": true,
+            "displayedTitle": "Monstros"
           },
           "SupportZone": {
             "isHidden": "no",
-            "height": 9,
             "alignment": "CENTER",
             "isHorizontalAllowed": true,
-            "displayedTitle": "Zona de Suporte"
+            "height": 9,
+            "displayedTitle": "Magias"
           },
           "FieldZone": {
             "isHidden": "no",
-            "height": 9,
+            "height": 18,
             "alignment": "CENTER",
             "isHorizontalAllowed": true,
+            "displayedTitle": "Zona de Campo",
+            "opponentAlignment": "CENTER",
+            "direction": "vertical"
+          },
+          "Stack": {
+            "isHidden": "no",
+            "height": 18,
+            "alignment": "CENTER",
             "displayedTitle": "Zona de Campo"
           },
           "Hand": {
@@ -145,9 +153,10 @@
             "alignment": "CENTER"
           },
           "Deck": {
-            "isHidden": "no",
+            "isHidden": "yes",
             "height": 19,
-            "alignment": "CENTER"
+            "alignment": "CENTER",
+            "displayedTitle": "Deck"
           },
           "Discard": {
             "isHidden": "no",
@@ -165,7 +174,7 @@
             "isHidden": "no",
             "height": 9,
             "alignment": "CENTER",
-            "displayedTitle": "Armadilhas Baixadas"
+            "displayedTitle": "Armadilhas"
           }
         },
         "autoPlayFromHand": {
