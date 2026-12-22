@@ -165,10 +165,10 @@
     }
   },
   "cards": {
-    "dataUrl": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/cards.json",
-    "cardBack": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/assets/card-back.jpg"
+    "dataUrl": "https://deniosaimons-create.github.io/MASTERS-TCG-ARENA/cards.json",
+    "cardBack": "https://deniosaimons-create.github.io/MASTERS-TCG-ARENA/assets/card-back.jpg"
   },
   "defaultRessources": {
-    "decksUrl": "https://SEU-DOMINIO/MASTERS-TCG-ARENA/decks.json"
+    "decksUrl": "https://deniosaimons-create.github.io/MASTERS-TCG-ARENA/decks.json"
   }
 }

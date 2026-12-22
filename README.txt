@@ -8,7 +8,7 @@ MASTERS TCG — PACOTE INICIAL TCG ARENA
 2. IMAGENS
 - Coloque cada imagem em assets/<SN>.jpg.
 - Adicione também assets/card-back.jpg para o verso padrão.
-- Antes de publicar, substitua https://SEU-DOMINIO/MASTERS-TCG-ARENA/ em game.json e cards.json pela URL pública real da pasta.
+- Antes de publicar, substitua https://deniosaimons-create.github.io/MASTERS-TCG-ARENA/ em game.json e cards.json pela URL pública real da pasta.
 
 3. DADOS PRESERVADOS
 - A planilha forneceu 64 cartas com SN único.
