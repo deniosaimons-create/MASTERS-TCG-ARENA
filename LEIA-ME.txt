@@ -1,0 +1,19 @@
+MASTERS TCG — AUTOMAÇÕES / TCG ARENA
+
+Arquivos:
+- game.json: configuração completa atualizada, preserva o layout e as URLs atuais.
+- scripts.js: motor de regras inicial avançado.
+- Masters_TCG_Regras_Automacao.xlsx: planilha original preservada com nova aba Regras de Automação (64 SNs).
+
+Instalação: substitua game.json e scripts.js no repositório, publique os dois e abra uma partida nova usando o game.json atualizado. cards.json não foi alterado.
+
+REGRA DE TRIBUTOS:
+Níveis 1-4: 0 tributos; níveis 5-7: 1 tributo; níveis 8-10: 2 tributos.
+Exceções explícitas: Força Delta e Força Gamma exigem 1 tributo conforme texto da própria carta; Alpha Dominion Zero só pode ser invocado pelo efeito de Conexão Cibernética.
+
+IMPORTANTE SOBRE A PLATAFORMA:
+A TCG Arena só permite que o script mova cartas do próprio jogador. No modo solo, combate contra cartas do lado adversário é uma simulação: pontos do defensor e número de monstros adversários são informados manualmente; a carta adversária não pode ser movida pelo script local. A calculadora aplica dano ao PV de teste e movimenta automaticamente as cartas próprias. Em multiplayer, o script de cada jogador deve executar as ações no seu próprio lado.
+
+Os efeitos escritos em texto livre não são código executável. A planilha separa os efeitos com automação implementada dos que ainda exigem alvo, escolha de custo, seleção de cartas ou cadeia. O script não finge executar esses efeitos: registra que a ação exige interação e não paga custos parcialmente.
+
+Validação realizada: JSON parseado; JavaScript validado por Node --check; regras de tributo verificadas em testes automatizados. Não foi possível executar uma partida real dentro da TCG Arena neste ambiente.
