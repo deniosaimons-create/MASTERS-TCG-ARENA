@@ -1,7 +1,7 @@
 {
   "name": "Masters TCG",
   "cardRotation": 90,
-  "customHelp": "MASTERS TCG — Regras básicas\nPontos de Vida iniciais: 8000. Mão inicial: 5 cartas. O primeiro jogador compra 1 carta ao iniciar seu primeiro turno.\nDeck: 60 a 80 cartas; máximo de 3 cópias por SN.\nTurno: Fase Inicial (compra e ações principais), Fase de Batalha (cada criatura pode atacar uma vez) e Fase Final.\nUma Invocação Normal por turno, na Fase Inicial ou Final. Magias: Fase Inicial ou Final. Armadilhas: conforme condições da carta, podendo responder em qualquer fase.\nZonas: Monstros, Suporte, Deck, Mão, Cemitério, Campo e Banidas.\nAs cadeias resolvem do último efeito ativado para o primeiro. Respostas podem continuar enquanto houver cartas/efeitos compatíveis.\nPainel automatizado inicial: controle de pontos de vida, fases e registro da Invocação Normal. Combate e efeitos individuais ainda exigem implementação adicional.\nAutomação Masters TCG: invocação normal validada por nível e tributos; invocações manuais inválidas são devolvidas à mão; fases, PV, combate de teste e efeitos reconhecidos pelo script. Efeitos com seleção de cartas do oponente, negação de cadeia ou condições complexas exigem interação específica e não são inferidos automaticamente do texto livre.",
+  "customHelp": "MASTERS TCG — Regras oficiais\nPV iniciais: 8.000. Mão inicial: 5 cartas. Compre 1 carta no início de cada turno.\nDeck: 60 a 80 cartas; máximo de 3 cópias por SN.\nTributos: níveis 1–4 = 0; níveis 5–7 = 1; níveis 8–10 = 2. Força Delta e Força Gamma exigem 1 tributo. Alpha Dominion Zero só pode ser invocado por Conexão Cibernética.\nFases: Inicial, Batalha e Final. Invocação Normal: uma por turno, na Fase Inicial ou Final. Magias: Fase Inicial ou Final. Armadilhas: podem responder a ações e ataques conforme seu efeito.\nCada monstro pode atacar uma vez por turno; Alpha Dominion Zero e Ruptura U-215 possuem ataques adicionais conforme seus efeitos. Não há ataques no primeiro turno da partida. Ataque direto só é permitido quando o oponente não controla monstros, salvo efeitos que autorizem exceção.\nEm combate entre monstros em Ataque, o controlador da criatura derrotada perde PV pela diferença de pontos; em empate, ambos são destruídos sem dano. Contra uma criatura em Defesa, não há dano aos PV: se o Ataque superar a Defesa, a criatura defensora é destruída. Monstros derrotados em combate vão ao Cemitério. Magias e Armadilhas de uso único vão ao Cemitério após resolução. Efeitos são ativados pelo painel Masters TCG; cadeias resolvem do último elo para o primeiro.\nAutomação: invocação e tributos, fases, PV, combate, solicitações entre jogadores, respostas de Armadilhas e efeitos de cartas com implementação no script. A TCG Arena limita cada jogador a alterar apenas as próprias cartas; ações sobre cartas adversárias são processadas pelo controlador delas. Efeitos que dependem de cartas ausentes do conjunto atual ou de informações não definidas na carta não podem ser concluídos automaticamente.",
   "deckBuilding": {
     "mainFilters": [
       "type",
@@ -113,6 +113,17 @@
                   }
                 }
               ]
+            },
+            {
+              "direction": "row",
+              "content": [
+                {
+                  "section": "MastersMatch",
+                  "style": {
+                    "display": "none"
+                  }
+                }
+              ]
             }
           ]
         },
@@ -124,14 +135,18 @@
             "isHorizontalAllowed": true,
             "events": {
               "onCardsEnter": "await mastersHandleMonsterEntry(transitionCards)"
-            }
+            },
+            "keepTappedNewTurn": true
           },
           "SupportZone": {
             "isHidden": "no",
             "height": 9,
             "alignment": "CENTER",
             "isHorizontalAllowed": true,
-            "displayedTitle": "Zona de Suporte"
+            "displayedTitle": "Zona de Suporte",
+            "events": {
+              "onCardsEnter": "await mastersHandleSupportEntry(transitionCards)"
+            }
           },
           "FieldZone": {
             "isHidden": "no",
@@ -147,7 +162,7 @@
             "alignment": "CENTER"
           },
           "Deck": {
-            "isHidden": "no",
+            "isHidden": "yes",
             "height": 19,
             "alignment": "CENTER"
           },
@@ -167,38 +182,64 @@
             "displayedTitle": "Banidas"
           },
           "TrapSet": {
-            "isHidden": "no",
+            "isHidden": "opponent-only",
             "height": 9,
             "alignment": "CENTER",
-            "displayedTitle": "Armadilhas Baixadas"
+            "displayedTitle": "Armadilhas Baixadas",
+            "events": {
+              "onCardsEnter": "await mastersHandleTrapEntry(transitionCards)"
+            }
           },
           "MastersControl": {
             "type": "custom",
             "defaultValue": {
               "hp": 8000,
+              "initialized": false,
               "phase": "Inicial",
-              "normalSummonUsed": false,
               "turnNumber": 0,
+              "normalSummonUsed": false,
               "pendingSummonId": "",
               "pendingSummonName": "",
-              "pendingSummonLevel": 0,
               "requiredTributes": 0,
               "selectedTributes": [],
               "authorizedSummons": [],
+              "handCards": [],
               "handMonsters": [],
               "fieldMonsters": [],
               "effectCards": [],
               "graveCards": [],
-              "attackUsed": [],
-              "positionChanged": [],
-              "modifiedPoints": {},
+              "opponentMonsters": [],
+              "incomingRequests": [],
+              "chain": [],
+              "pendingEffect": null,
+              "effectCandidates": [],
+              "pendingAttackId": "",
+              "pendingAttackerName": "",
+              "pendingBattle": null,
+              "requestSelectedCards": [],
+              "pendingRequestId": "",
               "usedEffects": [],
-              "tributesThisGame": 0,
-              "targetPoints": 0,
-              "targetPosition": "ATK",
-              "testOpponentHp": 8000,
-              "testOpponentMonsters": 0,
-              "lastNotice": "Selecione um monstro da mão para iniciar uma invocação."
+              "attackUsed": [],
+              "tributesThisTurn": 0,
+              "pendingDestructionIds": [],
+              "zynvoraActiveIds": [],
+              "lastNotice": "Partida pronta. Selecione uma ação no painel.",
+              "opponentHp": "—",
+              "pendingDirectQuarter": false,
+              "extraAction": "",
+              "blockedActionNextTurn": "",
+              "blockedActionThisTurn": "",
+              "cannotAttackUntil": {},
+              "positionChanged": [],
+              "pendingSentinelaRequestId": "",
+              "copyUsed": [],
+              "opponentHandCount": 0,
+              "pendingThroveorRequestId": "",
+              "pendingThroveorSourceId": "",
+              "effectTriggerQueue": [],
+              "pendingVulkharyonRequestId": "",
+              "pendingVulkharyonSourceId": "",
+              "opponentFieldInitialized": false
             },
             "blueprint": {
               "type": "div",
@@ -212,7 +253,7 @@
                 },
                 {
                   "type": "div",
-                  "children": "Seus PV: {{ game.data.MastersControl.hp }} | Oponente de teste: {{ game.data.MastersControl.testOpponentHp }}"
+                  "children": "Seus PV: {{ game.data.MastersControl.hp }} | PV do oponente: {{ game.data.MastersControl.opponentHp }}"
                 },
                 {
                   "type": "div",
@@ -238,7 +279,7 @@
                 },
                 {
                   "type": "div",
-                  "children": "Turno: {{ game.data.MastersControl.turnNumber }} | Fase: {{ game.data.MastersControl.phase }} | Invocação: {{ game.data.MastersControl.normalSummonUsed ? \"utilizada\" : \"disponível\" }}"
+                  "children": "Turno {{ game.data.MastersControl.turnNumber }} | Fase {{ game.data.MastersControl.phase }} | Invocação Normal: {{ game.data.MastersControl.normalSummonUsed ? \"utilizada\" : \"disponível\" }}"
                 },
                 {
                   "type": "div",
@@ -246,43 +287,48 @@
                 },
                 {
                   "type": "h4",
-                  "children": "Invocação Normal — escolha uma criatura da mão"
+                  "children": "Invocação Normal — tributos"
                 },
                 {
                   "type": "loop",
                   "iterable": "{{ game.data.MastersControl.handMonsters }}",
                   "template": {
                     "type": "button",
-                    "children": "{{ item.name }} (Nível {{ item.level }}) — {{ item.tributes }} tributo(s)",
+                    "children": "{{ item.name }} — Nível {{ item.level }} — {{ item.tributes < 0 ? \"somente por efeito\" : item.tributes + \" tributo(s)\" }}",
                     "onClick": "mastersSelectSummon(item.runtimeId)"
                   }
                 },
                 {
                   "type": "div",
-                  "children": "Criatura selecionada: {{ game.data.MastersControl.pendingSummonName }} | Tributos necessários: {{ game.data.MastersControl.requiredTributes }} | Selecionados: {{ game.data.MastersControl.selectedTributes.length }}"
+                  "children": "Selecionado: {{ game.data.MastersControl.pendingSummonName }} | Tributos necessários: {{ game.data.MastersControl.requiredTributes }} | Selecionados: {{ game.data.MastersControl.selectedTributes.length }}"
                 },
                 {
                   "type": "loop",
                   "iterable": "{{ game.data.MastersControl.fieldMonsters }}",
                   "template": {
                     "type": "button",
-                    "children": "{{ game.data.MastersControl.selectedTributes.includes(item.runtimeId) ? \"✓ \" : \"＋ \" }}{{ item.name }} ({{ item.points }} pontos)",
+                    "children": "{{ game.data.MastersControl.selectedTributes.includes(item.runtimeId) ? \"✓ \" : \"+ \" }}Tributar: {{ item.name }}",
                     "onClick": "mastersToggleTribute(item.runtimeId)"
                   }
                 },
                 {
-                  "type": "button",
-                  "children": "Confirmar Invocação Normal",
-                  "onClick": "await mastersConfirmNormalSummon()"
-                },
-                {
-                  "type": "button",
-                  "children": "Cancelar seleção",
-                  "onClick": "mastersCancelSummon()"
+                  "type": "div",
+                  "children": [
+                    {
+                      "type": "button",
+                      "children": "Confirmar Invocação Normal",
+                      "onClick": "await mastersConfirmNormalSummon()"
+                    },
+                    {
+                      "type": "button",
+                      "children": "Cancelar invocação",
+                      "onClick": "mastersCancelSummon()"
+                    }
+                  ]
                 },
                 {
                   "type": "h4",
-                  "children": "Fases do turno"
+                  "children": "Fases"
                 },
                 {
                   "type": "div",
@@ -306,68 +352,62 @@
                 },
                 {
                   "type": "h4",
-                  "children": "Combate — calculadora de teste"
-                },
-                {
-                  "type": "div",
-                  "children": "PV do oponente de teste (simulação local): {{ game.data.MastersControl.testOpponentHp }}"
-                },
-                {
-                  "type": "input-number",
-                  "props": {
-                    "value": "{{ game.data.MastersControl.testOpponentHp }}"
-                  },
-                  "onChange": "mastersSetTestOpponentHp(value)"
-                },
-                {
-                  "type": "div",
-                  "children": "Pontos do monstro defensor: {{ game.data.MastersControl.targetPoints }}"
-                },
-                {
-                  "type": "input-number",
-                  "props": {
-                    "value": "{{ game.data.MastersControl.targetPoints }}"
-                  },
-                  "onChange": "mastersSetTargetPoints(value)"
-                },
-                {
-                  "type": "div",
-                  "children": [
-                    {
-                      "type": "button",
-                      "children": "Defensor em ATK",
-                      "onClick": "mastersSetTargetPosition(\"ATK\")"
-                    },
-                    {
-                      "type": "button",
-                      "children": "Defensor em DEF",
-                      "onClick": "mastersSetTargetPosition(\"DEF\")"
-                    }
-                  ]
-                },
-                {
-                  "type": "div",
-                  "children": "Monstros do oponente (para validar ataque direto): {{ game.data.MastersControl.testOpponentMonsters }}"
-                },
-                {
-                  "type": "input-number",
-                  "props": {
-                    "value": "{{ game.data.MastersControl.testOpponentMonsters }}"
-                  },
-                  "onChange": "mastersSetTestOpponentMonsters(value)"
+                  "children": "Combate"
                 },
                 {
                   "type": "loop",
                   "iterable": "{{ game.data.MastersControl.fieldMonsters }}",
                   "template": {
                     "type": "button",
-                    "children": "Atacar com {{ item.name }} ({{ item.points }} pontos)",
-                    "onClick": "await mastersResolveAttack(item.runtimeId)"
+                    "children": "Atacar com {{ item.name }} — {{ item.points }} pontos",
+                    "onClick": "mastersChooseAttacker(item.runtimeId)"
                   }
                 },
                 {
+                  "type": "loop",
+                  "iterable": "{{ game.data.MastersControl.fieldMonsters }}",
+                  "template": {
+                    "type": "button",
+                    "children": "Mudar posição de {{ item.name }} — {{ item.isTapped ? \"DEF\" : \"ATK\" }}",
+                    "onClick": "await mastersTogglePosition(item.runtimeId)"
+                  }
+                },
+                {
+                  "type": "div",
+                  "children": "Atacante selecionado: {{ game.data.MastersControl.pendingAttackerName }}"
+                },
+                {
+                  "type": "loop",
+                  "iterable": "{{ game.data.MastersControl.opponentMonsters }}",
+                  "template": {
+                    "type": "button",
+                    "children": "Atacar {{ item.name }} — {{ item.points }} pontos ({{ item.isTapped ? \"DEF\" : \"ATK\" }})",
+                    "onClick": "mastersChooseDefender(item.runtimeId)"
+                  }
+                },
+                {
+                  "type": "div",
+                  "children": [
+                    {
+                      "type": "button",
+                      "children": "Ataque direto",
+                      "onClick": "await mastersResolveDirectAttack()"
+                    },
+                    {
+                      "type": "button",
+                      "children": "Passar janela de resposta",
+                      "onClick": "mastersPassBattleResponse()"
+                    },
+                    {
+                      "type": "button",
+                      "children": "Resolver combate",
+                      "onClick": "await mastersResolvePendingBattle()"
+                    }
+                  ]
+                },
+                {
                   "type": "h4",
-                  "children": "Efeitos ativáveis reconhecidos"
+                  "children": "Ativar efeitos e Armadilhas"
                 },
                 {
                   "type": "loop",
@@ -379,16 +419,162 @@
                   }
                 },
                 {
+                  "type": "div",
+                  "children": "Elo superior da cadeia: {{ game.data.MastersControl.chain.length ? game.data.MastersControl.chain[game.data.MastersControl.chain.length - 1].name : \"nenhum\" }}"
+                },
+                {
+                  "type": "button",
+                  "children": "Resolver último elo da cadeia",
+                  "onClick": "await mastersResolveTopChain()"
+                },
+                {
                   "type": "h4",
-                  "children": "Recuperar carta do Cemitério"
+                  "children": "Seleção do efeito ativo"
+                },
+                {
+                  "type": "div",
+                  "children": "Efeito: {{ game.data.MastersControl.pendingEffect ? game.data.MastersControl.pendingEffect.sourceName : \"nenhum\" }}"
                 },
                 {
                   "type": "loop",
-                  "iterable": "{{ game.data.MastersControl.graveCards }}",
+                  "iterable": "{{ game.data.MastersControl.effectCandidates }}",
                   "template": {
                     "type": "button",
-                    "children": "Recuperar {{ item.name }}",
-                    "onClick": "await mastersRecoverFromGrave(item.runtimeId)"
+                    "children": "{{ item.name }} — {{ item.zone }} {{ (game.data.MastersControl.pendingEffect.selectedByZone[item.zone] || []).includes(item.runtimeId) ? \"✓\" : \"+\" }}",
+                    "onClick": "mastersToggleEffectTarget(item.runtimeId,item.zone)"
+                  }
+                },
+                {
+                  "type": "div",
+                  "children": [
+                    {
+                      "type": "button",
+                      "children": "Confirmar alvos e ativar",
+                      "onClick": "await mastersCommitEffect()"
+                    },
+                    {
+                      "type": "button",
+                      "children": "Cancelar seleção",
+                      "onClick": "await mastersCancelPendingEffect()"
+                    }
+                  ]
+                },
+                {
+                  "type": "div",
+                  "children": "Novo tipo do Cientista Louco:"
+                },
+                {
+                  "type": "div",
+                  "children": [
+                    {
+                      "type": "button",
+                      "children": "Bruxo",
+                      "onClick": "mastersChooseEffectType(\"Bruxo\")"
+                    },
+                    {
+                      "type": "button",
+                      "children": "Máquina",
+                      "onClick": "mastersChooseEffectType(\"Máquina\")"
+                    },
+                    {
+                      "type": "button",
+                      "children": "Guerreiro",
+                      "onClick": "mastersChooseEffectType(\"Guerreiro\")"
+                    },
+                    {
+                      "type": "button",
+                      "children": "Dragão",
+                      "onClick": "mastersChooseEffectType(\"Dragão\")"
+                    },
+                    {
+                      "type": "button",
+                      "children": "Besta",
+                      "onClick": "mastersChooseEffectType(\"Besta\")"
+                    },
+                    {
+                      "type": "button",
+                      "children": "Fada",
+                      "onClick": "mastersChooseEffectType(\"Fada\")"
+                    },
+                    {
+                      "type": "button",
+                      "children": "Morto-vivo",
+                      "onClick": "mastersChooseEffectType(\"Morto-vivo\")"
+                    }
+                  ]
+                },
+                {
+                  "type": "div",
+                  "children": "Modos de Merlin:"
+                },
+                {
+                  "type": "div",
+                  "children": [
+                    {
+                      "type": "button",
+                      "children": "Descartar todas as mãos",
+                      "onClick": "mastersChooseAction(\"merlin_discard_all\")"
+                    },
+                    {
+                      "type": "button",
+                      "children": "Descartar três cartas da mão",
+                      "onClick": "mastersChooseAction(\"merlin_discard_three\")"
+                    }
+                  ]
+                },
+                {
+                  "type": "div",
+                  "children": "Ação antecipada:"
+                },
+                {
+                  "type": "div",
+                  "children": [
+                    {
+                      "type": "button",
+                      "children": "Invocação Normal",
+                      "onClick": "mastersChooseAction(\"summon\")"
+                    },
+                    {
+                      "type": "button",
+                      "children": "Ataque",
+                      "onClick": "mastersChooseAction(\"attack\")"
+                    },
+                    {
+                      "type": "button",
+                      "children": "Ativar Magia",
+                      "onClick": "mastersChooseAction(\"spell\")"
+                    },
+                    {
+                      "type": "button",
+                      "children": "Ativar Efeito",
+                      "onClick": "mastersChooseAction(\"effect\")"
+                    }
+                  ]
+                },
+                {
+                  "type": "h4",
+                  "children": "Solicitações do adversário"
+                },
+                {
+                  "type": "loop",
+                  "iterable": "{{ game.data.MastersControl.incomingRequests }}",
+                  "template": {
+                    "type": "button",
+                    "children": "{{ item.description }} — processar",
+                    "onClick": "await mastersProcessRequest(item.id)"
+                  }
+                },
+                {
+                  "type": "div",
+                  "children": "Selecione cartas da mão para atender uma solicitação de descarte:"
+                },
+                {
+                  "type": "loop",
+                  "iterable": "{{ game.data.MastersControl.handCards }}",
+                  "template": {
+                    "type": "button",
+                    "children": "{{ game.data.MastersControl.requestSelectedCards.includes(item.runtimeId) ? \"✓ \" : \"+ \" }}{{ item.name }}",
+                    "onClick": "mastersToggleRequestCard(item.runtimeId)"
                   }
                 }
               ]
@@ -399,6 +585,41 @@
               "onCardsUpdate": "await mastersRefreshBoard()"
             },
             "isShared": false
+          },
+          "MastersMatch": {
+            "type": "custom",
+            "defaultValue": {
+              "players": {},
+              "requests": [],
+              "chain": [],
+              "pointMods": {},
+              "pointOverrides": {},
+              "typeOverrides": {},
+              "equipment": {},
+              "equivalence": null,
+              "forcedAttack": {},
+              "negateNextAction": {},
+              "battlePending": null,
+              "lastBattle": null,
+              "requestSeq": 0,
+              "disabledCards": {},
+              "pointMultipliers": {},
+              "combatDestroyed": {}
+            },
+            "blueprint": {
+              "type": "div",
+              "props": {
+                "style": {
+                  "display": "none"
+                }
+              },
+              "children": []
+            },
+            "isShared": true,
+            "events": {
+              "onUpdate": "await mastersOnSharedUpdate()",
+              "onOpponentUpdate": "await mastersOnSharedUpdate()"
+            }
           }
         },
         "autoPlayFromHand": {
@@ -422,6 +643,6 @@
     "decksUrl": "https://deniosaimons-create.github.io/MASTERS-TCG-ARENA/decks.json"
   },
   "scriptsUrls": [
-    "https://deniosaimons-create.github.io/MASTERS-TCG-ARENA/scripts.js?v=3"
+    "https://deniosaimons-create.github.io/MASTERS-TCG-ARENA/scripts.js?v=1.0.1"
   ]
 }
