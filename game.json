@@ -1,7 +1,7 @@
 {
   "name": "Masters TCG",
   "cardRotation": 90,
-  "customHelp": "MASTERS TCG — Regras básicas\nPontos de Vida iniciais: 8000. Mão inicial: 5 cartas. O primeiro jogador compra 1 carta ao iniciar seu primeiro turno.\nDeck: 60 a 80 cartas; máximo de 3 cópias por SN.\nTurno: Fase Inicial (compra e ações principais), Fase de Batalha (cada criatura pode atacar uma vez) e Fase Final.\nUma Invocação Normal por turno, na Fase Inicial ou Final. Magias: Fase Inicial ou Final. Armadilhas: conforme condições da carta, podendo responder em qualquer fase.\nZonas: Monstros, Suporte, Deck, Mão, Cemitério, Campo e Banidas.\nAs cadeias resolvem do último efeito ativado para o primeiro. Respostas podem continuar enquanto houver cartas/efeitos compatíveis.\nAtenção: este texto documenta as regras; as automações avançadas ainda precisam ser implementadas em scripts.",
+  "customHelp": "MASTERS TCG — Regras básicas\nPontos de Vida iniciais: 8000. Mão inicial: 5 cartas. O primeiro jogador compra 1 carta ao iniciar seu primeiro turno.\nDeck: 60 a 80 cartas; máximo de 3 cópias por SN.\nTurno: Fase Inicial (compra e ações principais), Fase de Batalha (cada criatura pode atacar uma vez) e Fase Final.\nUma Invocação Normal por turno, na Fase Inicial ou Final. Magias: Fase Inicial ou Final. Armadilhas: conforme condições da carta, podendo responder em qualquer fase.\nZonas: Monstros, Suporte, Deck, Mão, Cemitério, Campo e Banidas.\nAs cadeias resolvem do último efeito ativado para o primeiro. Respostas podem continuar enquanto houver cartas/efeitos compatíveis.\nPainel automatizado inicial: controle de pontos de vida, fases e registro da Invocação Normal. Combate e efeitos individuais ainda exigem implementação adicional.",
   "deckBuilding": {
     "mainFilters": [
       "type",
@@ -102,6 +102,17 @@
                   }
                 }
               ]
+            },
+            {
+              "direction": "row",
+              "content": [
+                {
+                  "section": "MastersControl",
+                  "style": {
+                    "width": "100%"
+                  }
+                }
+              ]
             }
           ]
         },
@@ -154,6 +165,98 @@
             "height": 9,
             "alignment": "CENTER",
             "displayedTitle": "Armadilhas Baixadas"
+          },
+          "MastersControl": {
+            "type": "custom",
+            "defaultValue": {
+              "hp": 8000,
+              "phase": "Inicial",
+              "normalSummonUsed": false,
+              "turnNumber": 0
+            },
+            "blueprint": {
+              "type": "div",
+              "props": {
+                "className": "masters-control-panel"
+              },
+              "children": [
+                {
+                  "type": "div",
+                  "children": [
+                    "Masters TCG — Controle da partida"
+                  ]
+                },
+                {
+                  "type": "div",
+                  "children": [
+                    "Pontos de vida: {{ game.data.MastersControl.hp }}"
+                  ]
+                },
+                {
+                  "type": "div",
+                  "children": [
+                    {
+                      "type": "button",
+                      "children": "-100 PV",
+                      "onClick": "await adjustLifePoints(-100)"
+                    },
+                    {
+                      "type": "button",
+                      "children": "+100 PV",
+                      "onClick": "await adjustLifePoints(100)"
+                    },
+                    {
+                      "type": "input-number",
+                      "props": {
+                        "value": "{{ game.data.MastersControl.hp }}"
+                      },
+                      "onChange": "await setLifePoints(value)"
+                    }
+                  ]
+                },
+                {
+                  "type": "div",
+                  "children": [
+                    "Turno: {{ game.data.MastersControl.turnNumber }} | Fase: {{ game.data.MastersControl.phase }}"
+                  ]
+                },
+                {
+                  "type": "div",
+                  "children": [
+                    "Invocação Normal: {{ game.data.MastersControl.normalSummonUsed ? \"Utilizada\" : \"Disponível\" }}"
+                  ]
+                },
+                {
+                  "type": "div",
+                  "children": [
+                    {
+                      "type": "button",
+                      "children": "Registrar Invocação Normal",
+                      "onClick": "markNormalSummon()"
+                    },
+                    {
+                      "type": "button",
+                      "children": "Fase Inicial",
+                      "onClick": "setMastersPhase(\"Inicial\")"
+                    },
+                    {
+                      "type": "button",
+                      "children": "Fase de Batalha",
+                      "onClick": "setMastersPhase(\"Batalha\")"
+                    },
+                    {
+                      "type": "button",
+                      "children": "Fase Final",
+                      "onClick": "setMastersPhase(\"Final\")"
+                    }
+                  ]
+                }
+              ]
+            },
+            "events": {
+              "onPlayersReady": "initializeMastersControl()",
+              "onNewTurn": "handleMastersNewTurn()"
+            }
           }
         },
         "autoPlayFromHand": {
@@ -175,5 +278,8 @@
   },
   "defaultRessources": {
     "decksUrl": "https://deniosaimons-create.github.io/MASTERS-TCG-ARENA/decks.json"
-  }
+  },
+  "scriptsUrls": [
+    "https://deniosaimons-create.github.io/MASTERS-TCG-ARENA/scripts.js"
+  ]
 }
